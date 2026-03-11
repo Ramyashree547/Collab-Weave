@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\httpcore\_async\http_proxy.py
+# hypothesis_version: 6.151.9
+
+[b'%b:%d', b'%b://%b%b', b'%b://%b:%d%b', b'*/*', b'Accept', b'CONNECT', b'Host', b'http', b'https', 200, 299, '%d %s', 'DEFAULT', 'FORWARD_ONLY', 'TUNNEL_ONLY', 'ascii']

@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\deep_translator\exceptions.py
+# hypothesis_version: 6.151.9
+
+[400, 401, 402, 403, 404, 413, 422, 429, 500, 501, 503, 'API server error', 'ERR_BAD_REQUEST', 'ERR_KEY_BLOCKED', 'ERR_KEY_INVALID', 'ERR_TEXT_TOO_LONG', '{} --> {}', '{}: {}']

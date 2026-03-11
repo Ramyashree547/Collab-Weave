@@ -1,0 +1,4 @@
+# file: F:\Web Development\B2G\services\problem_service.py
+# hypothesis_version: 6.151.9
+
+['Coordinating', 'Fund Requested', 'Funded', 'Reported', 'Resolved', 'collaboration_plan', 'created_at', 'id', 'original_text', 'participant_count', 'participants', 'plan_data', 'progress_updates', 'status', 'translated_text', 'update_count', 'user_id']

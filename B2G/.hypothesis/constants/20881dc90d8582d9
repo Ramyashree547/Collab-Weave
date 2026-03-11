@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\httpcore\_async\http2.py
+# hypothesis_version: 6.151.9
+
+[b'%s:%d', b':', b':authority', b':method', b':path', b':scheme', b':status', b'HTTP/2', b'content-length', b'host', b'http', b'https', b'transfer-encoding', 100, 200, 443, 4096, 65536, '_initialization_lock', '_read_lock', 'ascii', 'close_connection=%r', 'error_code', 'ignore', 'stream_id']

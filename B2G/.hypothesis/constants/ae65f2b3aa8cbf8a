@@ -1,0 +1,4 @@
+# file: F:\Web Development\B2G\services\funding_service.py
+# hypothesis_version: 6.151.9
+
+['Approved', 'Fund Requested', 'Funded', 'NGO', 'Proposal not found', 'Proposal rejected', 'Rejected', 'Secondary', 'Tertiary', 'Timeline is required', 'User not found', 'collaboration_plan', 'created_at', 'email', 'id', 'name', 'ngo', 'ngo_id', 'original_text', 'plan_data', 'problem', 'problem_id', 'role', 'status', 'subtype', 'translated_text', 'user_id']

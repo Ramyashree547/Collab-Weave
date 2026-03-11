@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\bs4\_typing.py
+# hypothesis_version: 6.151.9
+
+['AttributeValueList', 'NavigableString', 'PageElement', 'ResultSet[Tag]', 'Tag']

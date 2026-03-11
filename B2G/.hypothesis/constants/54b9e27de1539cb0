@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\speech_recognition\recognizers\whisper_local\faster_whisper.py
+# hypothesis_version: 6.151.9
+
+['__main__', 'audio_file', 'auto', 'base', 'cpu', 'gpu', 'language', 'segments', 'text', 'transcribe', 'translate']

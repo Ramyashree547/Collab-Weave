@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\speech_recognition\recognizers\google_cloud.py
+# hypothesis_version: 6.151.9
+
+[8000, 48000, 'en-US', 'encoding', 'language_code', 'preferred_phrases', 'sample_rate_hertz', 'show_all', 'speech_contexts']

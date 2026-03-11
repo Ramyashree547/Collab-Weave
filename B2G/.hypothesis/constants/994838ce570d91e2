@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\httpcore\_async\connection_pool.py
+# hypothesis_version: 6.151.9
+
+[b'http', b'https', 0.0, 1.0, '_internal_semaphore', 'pool', 'reuse connection=%r']

@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\speech_recognition\recognizers\whisper_local\whisper.py
+# hypothesis_version: 6.151.9
+
+['base', 'fp16', 'transcribe', 'translate']

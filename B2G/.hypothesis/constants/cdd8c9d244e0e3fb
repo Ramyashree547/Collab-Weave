@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\aifc\__init__.py
+# hypothesis_version: 6.151.9
+
+[b'\x00', b'AIFC', b'AIFF', b'ALAW', b'COMM', b'FORM', b'FVER', b'G722', b'MARK', b'NONE', b'SOWT', b'SSND', b'ULAW', b'alaw', b'not compressed', b'sowt', b'ulaw', 0.0, 2.0, 1.79769313486231e+308, 255, 1024, 16382, 16383, 16384, 32767, 32768, 2726318400, 4294967296, '.aiff', '>H', '>L', '>h', '>l', 'B', 'Done.', 'Error', 'Reading', 'Sampling frequency', 'Writing', '__main__', '_adpcmstate', '_aifc_params', 'bad # of channels', 'bad frame rate', 'bad sample width', 'compname  =', 'comptype  =', 'frame rate not set', 'framerate =', 'ignore', 'mode', 'nchannels =', 'nframes   =', 'open', 'r', 'rb', 's', 'sample width not set', 'sampwidth =', 'w', 'wb']

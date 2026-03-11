@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\httpcore\_sync\connection.py
+# hypothesis_version: 6.151.9
+
+[b'https', 'HTTP/2', '_request_lock', 'h2', 'http/1.1']

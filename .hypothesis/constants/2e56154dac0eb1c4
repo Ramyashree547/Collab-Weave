@@ -1,0 +1,4 @@
+# file: C:\Users\lnity\Downloads\B2G\B2G\database\queries.py
+# hypothesis_version: 6.151.2
+
+['amount', 'created_at', 'description', 'email', 'id', 'impact', 'joined_at', 'name', 'ngo_email', 'ngo_id', 'ngo_name', 'original_text', 'password', 'plan_data', 'problem_id', 'problem_status', 'problem_text', 'resources', 'role', 'status', 'subtype', 'timeline', 'timestamp', 'translated_text', 'update_text', 'user_email', 'user_id', 'user_name', 'user_role']

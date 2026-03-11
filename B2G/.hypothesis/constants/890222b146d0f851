@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\speech_recognition\recognizers\pocketsphinx.py
+# hypothesis_version: 6.151.9
+
+[7.5, 100, 110, 16000, '-dict', '-hmm', '-lm', '-logfn', 'acoustic-model', 'en-US', 'keywords', 'pocketsphinx-data', 'w', '{0}.{0}', '{0}/{1}.fsg', '{} /1e{}/\n']

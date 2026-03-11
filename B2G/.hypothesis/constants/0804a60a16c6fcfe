@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\speech_recognition\recognizers\whisper_api\openai.py
+# hypothesis_version: 6.151.9
+
+['--language', '--model', '--prompt', '--verbose', '-l', '-m', '-p', '-v', 'AudioData', '__main__', 'audio_file', 'gpt-4o-transcribe', 'json', 'language', 'model', 'prompt', 'speech_recognition', 'store_true', 'whisper-1']

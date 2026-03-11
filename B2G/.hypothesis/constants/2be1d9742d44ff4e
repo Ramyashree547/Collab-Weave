@@ -1,0 +1,4 @@
+# file: C:\Users\ramya\AppData\Roaming\Python\Python314\site-packages\httpcore\__init__.py
+# hypothesis_version: 6.151.9
+
+['0.9.1', 'AsyncByteStream', 'AsyncConnectionPool', 'AsyncHTTPProxy', 'AsyncHTTPTransport', 'CloseError', 'ConnectError', 'ConnectTimeout', 'NetworkError', 'PoolTimeout', 'ReadError', 'ReadTimeout', 'SyncByteStream', 'SyncConnectionPool', 'SyncHTTPProxy', 'SyncHTTPTransport', 'TimeoutException', 'WriteError', 'WriteTimeout']
