@@ -1,0 +1,4 @@
+{
+  "B2G/tests/test_funding_service.py::test_property_23_funding_approval_cascading_updates": true,
+  "B2G/tests/test_ai_properties.py": true
+}
